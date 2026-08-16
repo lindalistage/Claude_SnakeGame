@@ -1,6 +1,9 @@
 # Python 缓存目录
 __pycache__/
 
+# AI 编程工具的本地设置（私有，不上传）
+.claude/
+
 # 游戏运行时自动生成的最高分存档（属于本地数据，不上传）
 highscore.txt
 
