@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c \"import pygame; print\\('pygame', pygame.version.ver\\)\")",
+      "Bash(python *)",
+      "Bash(ps -W)"
+    ]
+  }
+}
